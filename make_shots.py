@@ -30,3 +30,5 @@ shoot('lvl2portal', "game.screen='menu'; startLevel(2,true); game.narration=null
 shoot('lvl3arena', "game.screen='menu'; startLevel(3,true); game.narration=null; game.player.x=4420; game.camX=3760; game.boss.arena=true; game.orbs=[]; spawnQuestionOrbs();", frames=30)
 shoot('lvl3far', "game.screen='menu'; startLevel(3,true); game.narration=null; game.player.x=3600; game.camX=2960;", frames=30)
 shoot('bossdamage', "game.screen='menu'; startLevel(3,true); game.narration=null; game.player.x=4050; game.camX=3400; game.boss.arena=true; addCorrect();", frames=30)
+shoot('run', "game.screen='menu'; startLevel(1,true); game.narration=null; game.player.x=600; game.camX=100; keys['ArrowRight']=true;", frames=45)
+shoot('run2', "game.screen='menu'; startLevel(1,true); game.narration=null; game.player.x=600; game.camX=100; keys['ArrowRight']=true;", frames=50)

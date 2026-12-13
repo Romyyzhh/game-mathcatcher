@@ -1,0 +1,25 @@
+{
+  "name": "mathcatcher",
+  "version": "1.0.0",
+  "main": ".check.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Romyyzhh/game-mathcatcher.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Romyyzhh/game-mathcatcher/issues"
+  },
+  "homepage": "https://github.com/Romyyzhh/game-mathcatcher#readme",
+  "description": "",
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/cli": "^8.7.1",
+    "@capacitor/core": "^9.2.0"
+  }
+}
